@@ -1,8 +1,8 @@
-# RFLink
+# FM-bridge-for-amatuer-digital-modes
 
 **An all-in-one digital-to-FM radio gateway for amateur radio.**
 
-RFLink is a standalone Windows application that links digital voice networks to analog FM radio. It integrates digital voice, FM audio handling, station identification, audio management, and DTMF remote control in a single self-contained program.
+FM-bridge-for-amatuer-digital-modes is a standalone Windows application that links digital voice networks to analog FM radio. It integrates digital voice, FM audio handling, station identification, audio management, and DTMF remote control in a single self-contained program.
 
 > **Status: planning.** Nothing here is released yet. The docs describe intended behavior and open decisions.
 
@@ -40,7 +40,7 @@ Later versions are planned to add P25, NXDN, D-STAR, and YSF.
 
 ## Important notice
 
-RFLink is intended for licensed amateur radio operators. The operator is responsible for holding the proper license, operating the station within the rules, radio configuration, and any frequency coordination. Nothing in this project is legal advice. See [Compliance](docs/compliance.md).
+FM-bridge-for-amatuer-digital-modes is intended for licensed amateur radio operators. The operator is responsible for holding the proper license, operating the station within the rules, radio configuration, and any frequency coordination. Nothing in this project is legal advice. See [Compliance](docs/compliance.md).
 
 ## License
 

@@ -1,15 +1,15 @@
 # Radio setup (user responsibility)
 
-*Draft. RFLink does not control the physical radio's frequency settings. This page lists what the user configures.*
+*Draft. FM-bridge-for-amatuer-digital-modes does not control the physical radio's frequency settings. This page lists what the user configures.*
 
 ## What you configure on the radio
 
 - **Receive frequency:** the input frequency your station listens on.
-- **Transmit offset and direction:** the radio shifts to the output frequency when it transmits. RFLink does not set this.
-- **VOX:** if you use VOX keying, the radio keys from the audio RFLink sends. Tune sensitivity and delay on the radio.
+- **Transmit offset and direction:** the radio shifts to the output frequency when it transmits. FM-bridge-for-amatuer-digital-modes does not set this.
+- **VOX:** if you use VOX keying, the radio keys from the audio FM-bridge-for-amatuer-digital-modes sends. Tune sensitivity and delay on the radio.
 - **Radio timeout timer:** enable the radio's own transmit timeout as an independent safety layer.
 
-## What you configure in RFLink
+## What you configure in FM-bridge-for-amatuer-digital-modes
 
 - Audio input and output devices, and levels.
 - Callsign and identification settings (required before transmit is enabled).

@@ -3,7 +3,7 @@
 **Status:** Open
 
 ## Context
-DMR voice uses the AMBE+2 vocoder. RFLink must encode (FM to DMR) and decode (DMR to FM).
+DMR voice uses the AMBE+2 vocoder. FM-bridge-for-amatuer-digital-modes must encode (FM to DMR) and decode (DMR to FM).
 
 ## Findings so far
 - Open-source implementations exist. mbelib is a decoder. A newer C library, xombe, claims encode and decode for AMBE 2400 and AMBE+2 (not yet evaluated for quality).

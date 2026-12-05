@@ -1,6 +1,6 @@
 # Contributing
 
-RFLink is in the planning stage. Helpful contributions right now:
+FM-bridge-for-amatuer-digital-modes is in the planning stage. Helpful contributions right now:
 
 - Review the [roadmap](docs/roadmap.md), [architecture](docs/architecture.md), and [compliance](docs/compliance.md) docs and open issues for gaps or errors.
 - Weigh in on open items in [decisions](docs/decisions/README.md).

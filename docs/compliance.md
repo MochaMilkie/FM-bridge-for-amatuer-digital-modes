@@ -4,7 +4,7 @@
 
 ## 1. Scope and assumptions
 
-- RFLink is for licensed amateur operators in the United States under 47 CFR Part 97.
+- FM-bridge-for-amatuer-digital-modes is for licensed amateur operators in the United States under 47 CFR Part 97.
 - The FM side is an amateur station. The DMR side connects to amateur digital voice networks.
 - The software should make compliant operation easy, but the station licensee and control operator remain responsible.
 
@@ -42,7 +42,7 @@ Because the gateway automatically retransmits other amateur stations, it must be
 ## 5. Control and automatic operation (97.109)
 
 - Automatic control must cease on FCC notification of improper transmission or harmful interference.
-- RFLink needs a remote disable and a documented off-air procedure.
+- FM-bridge-for-amatuer-digital-modes needs a remote disable and a documented off-air procedure.
 - In remote-controlled configurations, a failed control link must limit transmission to no more than 3 minutes.
 
 ## 6. Prohibited content (97.113)
